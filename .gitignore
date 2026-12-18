@@ -1,0 +1,11 @@
+# experiment results
+runs/
+comparison/
+
+# Python / tooling caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
