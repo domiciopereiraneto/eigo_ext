@@ -28,6 +28,7 @@ exactly. No model weight is ever trained.
 ├── AGENTS.md                    this file
 ├── pyproject.toml               package metadata, dependencies, `eigo` console script, pytest config
 ├── .gitignore                   ignores runs/, comparison/, caches
+├── LICENSE                      CC BY-NC-SA 4.0 (non-commercial, share-alike)
 ├── eigo/                        the package (≈ 5,000 lines)
 │   ├── __init__.py              exports Config, load_config, __version__
 │   ├── __main__.py              `python -m eigo` → cli.main()

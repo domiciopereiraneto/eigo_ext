@@ -418,3 +418,9 @@ eigo/
 configs/         example configs, the comparable grid in experiments/, reference.yaml
 tests/           CPU tests with a toy backend
 ```
+
+## License
+
+[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](LICENSE) (CC BY-NC-SA 4.0):
+you may use, share and adapt this code for non-commercial purposes, with attribution, and share
+adaptations under the same license. The models and scorers that eigo downloads keep their own licenses.
