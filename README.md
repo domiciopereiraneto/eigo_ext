@@ -21,7 +21,7 @@ prompt ──encode──▶ E0 ──▶ E(x) = E0 + s·B·x ──▶ frozen d
 | Workflows | one prompt, a dataset of prompts (Parti, DrawBench, DiffusionDB, your own file), Optuna tuning, statistical comparison of methods |
 | Robustness | strict configs, checkpoint/resume of every run, bit-reproducible renders, multi-GPU sharding |
 
-If you are an LLM agent, or want a map of the code, read [AGENTS.md](AGENTS.md).
+[AGENTS.md](AGENTS.md): contains descriptions to help the processing of this repository by LLM agents.
 
 ---
 
